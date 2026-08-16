@@ -1,0 +1,162 @@
+[
+ {
+  "id": "why-salary",
+  "slug": "pochemu-nashi-specialisty-na-oklade",
+  "tag": "Как мы работаем",
+  "tagEn": "How we work",
+  "date": "2026-07-28",
+  "readMin": 6,
+  "cover": "/img/int-3.svg",
+  "title": "Почему специалисты Rillow получают оклад, а не процент",
+  "titleEn": "Why Rillow specialists earn a salary, not a commission",
+  "lead": "Комиссия с продажи — это конфликт интересов, встроенный в профессию. Мы убрали его из уравнения.",
+  "leadEn": "Sale commission is a conflict of interest built into the job. We removed it from the equation.",
+  "body": [
+   "Классический риелтор зарабатывает процент от суммы сделки. Из этого следуют две вещи, о которых редко говорят вслух: ему выгодно, чтобы вы купили — и чтобы вы купили дороже.",
+   "Специалист по показам Rillow получает фиксированный оклад и премию за качество работы: скорость ответа, оценки клиентов, полнота информации об объекте. В формуле его дохода нет цены сделки.",
+   "Что это меняет на практике. Специалист спокойно скажет «этот дом вам не подходит» — ему за это ничего не будет. Он покажет историю цены объекта, даже если она невыгодна продавцу. Он не будет торопить вас с задатком.",
+   "Мы не утверждаем, что все риелторы работают плохо. Мы утверждаем, что хорошая работа не должна требовать от человека действовать против собственного кошелька.",
+   "Специалисты проходят обучение в Rillow Academy: право, ипотека, оценка, техническое состояние дома, коммуникация. Аттестация — раз в полгода."
+  ],
+  "bodyEn": [
+   "A traditional agent earns a percentage of the deal. Two things follow that are rarely said out loud: it pays for you to buy, and it pays for you to buy expensive.",
+   "A Rillow showing specialist earns a fixed salary plus a quality bonus — response time, client ratings, completeness of the property record. The deal price does not appear in their pay formula.",
+   "What that changes in practice. The specialist can calmly say \"this home is not right for you\" at no cost to themselves. They will show you the price history even when it hurts the seller. They will not rush you into a deposit.",
+   "We are not claiming every agent works badly. We are claiming that good work should not require a person to act against their own wallet.",
+   "Specialists train at Rillow Academy: law, mortgages, valuation, building condition, communication. Re-certification every six months."
+  ]
+ },
+ {
+  "id": "price-history",
+  "slug": "kak-chitat-istoriyu-ceny",
+  "tag": "Гид покупателя",
+  "tagEn": "Buyer guide",
+  "date": "2026-07-14",
+  "readMin": 5,
+  "cover": "/img/ext-4.svg",
+  "title": "Как читать историю цены объекта",
+  "titleEn": "How to read a listing’s price history",
+  "lead": "Объект, который трижды подешевел за 90 дней, рассказывает о себе больше, чем любое описание.",
+  "leadEn": "A home that dropped in price three times in 90 days tells you more than any description.",
+  "body": [
+   "Rillow показывает всю историю цены и дат публикации по каждому объекту. Это не жест доброй воли, а часть продукта: асимметрия информации — главный способ переплатить.",
+   "Первое, на что стоит смотреть, — срок экспозиции. Медианный срок продажи квартиры в крупном городе — 60–90 дней. Если объект висит 150 дней без снижения цены, продавец либо не мотивирован, либо цена нереалистична.",
+   "Второе — амплитуда снижений. Три снижения по 2% — это тонкая настройка. Одно снижение на 12% — это смена стратегии, и часто сигнал, что торг возможен дальше.",
+   "Третье — повторные публикации. Снятие и повторное размещение обнуляет счётчик дней на других площадках. У нас — нет: мы храним историю по кадастровому номеру.",
+   "И последнее: сравнивайте цену за метр со средней по району. Мы считаем это за вас и показываем отклонение в процентах прямо в карточке."
+  ],
+  "bodyEn": [
+   "Rillow shows the full price and publication history for every listing. Not a goodwill gesture — a product decision: information asymmetry is the main way people overpay.",
+   "Look at days on market first. The median sale in a large Russian city takes 60–90 days. A home sitting for 150 days with no price move means either an unmotivated seller or an unrealistic price.",
+   "Second, the size of the cuts. Three 2% cuts is fine-tuning. One 12% cut is a change of strategy — and often a signal there is more room to negotiate.",
+   "Third, relistings. Delisting and reposting resets the day counter on most portals. Not here: we keep history against the cadastral number.",
+   "Finally, compare the price per square metre with the district average. We calculate it for you and show the deviation right on the card."
+  ]
+ },
+ {
+  "id": "mortgage-2026",
+  "slug": "ipoteka-chto-proverit",
+  "tag": "Ипотека",
+  "tagEn": "Mortgage",
+  "date": "2026-06-30",
+  "readMin": 7,
+  "cover": "/img/int-8.svg",
+  "title": "Ипотека: что проверить до подписания",
+  "titleEn": "Mortgage: what to check before you sign",
+  "lead": "Ставка — не единственное число в договоре. Иногда даже не самое важное.",
+  "leadEn": "The rate is not the only number in the contract. Sometimes not even the most important one.",
+  "body": [
+   "Сравнивайте не ставку, а полную стоимость кредита: страхование жизни и титула, комиссию за снижение ставки, оценку объекта, аккредитив.",
+   "Проверьте, что ставка не «плавающая после первого года». Красивая цифра в рекламе часто действует 12 месяцев.",
+   "Уточните условия досрочного погашения: сокращение срока обычно выгоднее сокращения платежа, но не все банки дают выбор в приложении.",
+   "Если объект — новостройка, проверьте аккредитацию банка у застройщика и escrow-счёт. Без эскроу сделка требует отдельного разговора с юристом.",
+   "Калькулятор Rillow считает платёж, переплату и график — но окончательные условия всегда в решении банка."
+  ],
+  "bodyEn": [
+   "Compare the total cost of credit, not the headline rate: life and title insurance, rate-buydown fees, valuation, escrow letter.",
+   "Check the rate is not floating after year one. The attractive number in the ad often applies for 12 months.",
+   "Ask how early repayment works: cutting the term usually beats cutting the payment, but not every bank offers the choice in-app.",
+   "For a new development, verify the bank is accredited with the developer and that an escrow account is used. Without escrow, talk to a lawyer first.",
+   "The Rillow calculator estimates payment, overpayment and schedule — but the binding terms are always the bank’s decision."
+  ]
+ },
+ {
+  "id": "viewing-checklist",
+  "slug": "chek-list-osmotra",
+  "tag": "Гид покупателя",
+  "tagEn": "Buyer guide",
+  "date": "2026-06-11",
+  "readMin": 4,
+  "cover": "/img/int-16.svg",
+  "title": "Чек-лист осмотра: 18 вещей за 30 минут",
+  "titleEn": "Viewing checklist: 18 things in 30 minutes",
+  "lead": "Что смотреть, что нюхать и какие вопросы задавать, пока вы стоите в квартире.",
+  "leadEn": "What to look at, what to smell, and what to ask while you are standing in the flat.",
+  "body": [
+   "Приходите днём: естественный свет показывает состояние стен и окон честнее любой лампы.",
+   "Откройте воду на кухне и в ванной одновременно — оцените напор. Загляните под мойку: следы подтёков видно сразу.",
+   "Проверьте углы у окон и наружных стен на предмет плесени, особенно в панельных домах.",
+   "Откройте и закройте каждое окно и дверь. Перекос створки — часто признак усадки или дешёвого монтажа.",
+   "Послушайте: слышно ли соседей и лифтовую шахту. Постойте молча полминуты.",
+   "Спросите у специалиста Rillow историю цены, срок экспозиции и сколько было показов за 30 дней. Он обязан ответить — это в его инструкции."
+  ],
+  "bodyEn": [
+   "Come during the day: natural light shows the condition of walls and windows more honestly than any lamp.",
+   "Run the kitchen and bathroom taps at the same time and judge the pressure. Look under the sink — leak stains show immediately.",
+   "Check corners near windows and external walls for mould, especially in panel buildings.",
+   "Open and close every window and door. A misaligned sash often means settling or cheap installation.",
+   "Listen: can you hear neighbours or the lift shaft? Stand in silence for thirty seconds.",
+   "Ask your Rillow specialist for the price history, days on market and number of viewings in the last 30 days. They are required to answer — it is in their playbook."
+  ]
+ },
+ {
+  "id": "rillow-estimate",
+  "slug": "kak-rabotaet-ocenka-rillow",
+  "tag": "Продукт",
+  "tagEn": "Product",
+  "date": "2026-05-22",
+  "readMin": 5,
+  "cover": "/img/ext-9.svg",
+  "title": "Как устроена Оценка Rillow",
+  "titleEn": "How the Rillow Estimate works",
+  "lead": "И почему мы всегда показываем интервал, а не одну красивую цифру.",
+  "leadEn": "And why we always show a range instead of one confident number.",
+  "body": [
+   "Оценка Rillow — это статистическая модель, а не заключение оценщика. Она смотрит на сопоставимые сделки в районе, площадь, этаж, год постройки, состояние и удалённость от метро.",
+   "Мы показываем интервал, потому что модель не знает про вид из окна, соседей и запах в подъезде. Диапазон честнее точки.",
+   "Модель ошибается чаще всего на нетипичных объектах: пентхаусы, первые этажи с отдельным входом, квартиры после перепланировки без согласования.",
+   "Для сделки нужна независимая оценка — банк примет только её. Оценка Rillow нужна, чтобы вы понимали, где находитесь до разговора о цене."
+  ],
+  "bodyEn": [
+   "The Rillow Estimate is a statistical model, not an appraiser’s report. It looks at comparable deals in the district, area, floor, build year, condition and distance to metro.",
+   "We show a range because the model does not know about the view, the neighbours, or the smell in the stairwell. A range is more honest than a point.",
+   "The model is least reliable on unusual homes: penthouses, ground floors with private entrances, flats with unapproved layout changes.",
+   "A transaction needs an independent appraisal — the bank will only accept that. The Rillow Estimate exists so you know where you stand before the price conversation."
+  ]
+ },
+ {
+  "id": "renting",
+  "slug": "arenda-bez-komissii",
+  "tag": "Аренда",
+  "tagEn": "Renting",
+  "date": "2026-05-06",
+  "readMin": 5,
+  "cover": "/img/int-21.svg",
+  "title": "Аренда без комиссии: где подвох",
+  "titleEn": "No-commission rentals: where is the catch",
+  "lead": "Короткий ответ: подвоха нет, но есть депозит, страховка и правила съезда.",
+  "leadEn": "Short answer: no catch — but there is a deposit, insurance and move-out rules.",
+  "body": [
+   "Rillow не берёт комиссию с арендатора. Показ проводит штатный специалист, его работа оплачена окладом.",
+   "Депозит — не комиссия. Он возвращается при выезде за вычетом подтверждённого ущерба. Мы фиксируем состояние квартиры фото-описью в день заезда.",
+   "Договор — типовой, на русском и английском, с приложением описи имущества и показаний счётчиков.",
+   "Индексация платы прописывается заранее: раз в год, не выше согласованного потолка. Никаких «с завтрашнего дня +15%»."
+  ],
+  "bodyEn": [
+   "Rillow charges tenants no commission. Viewings are run by a salaried specialist whose work is already paid for.",
+   "A deposit is not a commission. It comes back on move-out minus documented damage. We record the flat’s condition with a photo inventory on day one.",
+   "The contract is standard, in Russian and English, with an inventory annex and meter readings.",
+   "Rent indexation is agreed up front: once a year, capped. No \"from tomorrow, plus 15%\"."
+  ]
+ }
+]

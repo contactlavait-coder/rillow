@@ -1,0 +1,152 @@
+{
+  "exteriors": [
+    "/img/ext-1.svg",
+    "/img/ext-2.svg",
+    "/img/ext-3.svg",
+    "/img/ext-4.svg",
+    "/img/ext-5.svg",
+    "/img/ext-6.svg",
+    "/img/ext-7.svg",
+    "/img/ext-8.svg",
+    "/img/ext-9.svg",
+    "/img/ext-10.svg",
+    "/img/ext-11.svg",
+    "/img/ext-12.svg",
+    "/img/ext-13.svg",
+    "/img/ext-14.svg",
+    "/img/ext-15.svg",
+    "/img/ext-16.svg"
+  ],
+  "houses": [
+    "/img/house-1.svg",
+    "/img/house-2.svg",
+    "/img/house-3.svg",
+    "/img/house-4.svg",
+    "/img/house-5.svg",
+    "/img/house-6.svg",
+    "/img/house-7.svg",
+    "/img/house-8.svg"
+  ],
+  "interiors": [
+    {
+      "src": "/img/int-1.svg",
+      "room": "Кухня"
+    },
+    {
+      "src": "/img/int-2.svg",
+      "room": "Спальня"
+    },
+    {
+      "src": "/img/int-3.svg",
+      "room": "Санузел"
+    },
+    {
+      "src": "/img/int-4.svg",
+      "room": "Прихожая"
+    },
+    {
+      "src": "/img/int-5.svg",
+      "room": "Балкон"
+    },
+    {
+      "src": "/img/int-6.svg",
+      "room": "Гостиная"
+    },
+    {
+      "src": "/img/int-7.svg",
+      "room": "Кухня"
+    },
+    {
+      "src": "/img/int-8.svg",
+      "room": "Спальня"
+    },
+    {
+      "src": "/img/int-9.svg",
+      "room": "Санузел"
+    },
+    {
+      "src": "/img/int-10.svg",
+      "room": "Прихожая"
+    },
+    {
+      "src": "/img/int-11.svg",
+      "room": "Балкон"
+    },
+    {
+      "src": "/img/int-12.svg",
+      "room": "Гостиная"
+    },
+    {
+      "src": "/img/int-13.svg",
+      "room": "Кухня"
+    },
+    {
+      "src": "/img/int-14.svg",
+      "room": "Спальня"
+    },
+    {
+      "src": "/img/int-15.svg",
+      "room": "Санузел"
+    },
+    {
+      "src": "/img/int-16.svg",
+      "room": "Прихожая"
+    },
+    {
+      "src": "/img/int-17.svg",
+      "room": "Балкон"
+    },
+    {
+      "src": "/img/int-18.svg",
+      "room": "Гостиная"
+    },
+    {
+      "src": "/img/int-19.svg",
+      "room": "Кухня"
+    },
+    {
+      "src": "/img/int-20.svg",
+      "room": "Спальня"
+    },
+    {
+      "src": "/img/int-21.svg",
+      "room": "Санузел"
+    },
+    {
+      "src": "/img/int-22.svg",
+      "room": "Прихожая"
+    },
+    {
+      "src": "/img/int-23.svg",
+      "room": "Балкон"
+    },
+    {
+      "src": "/img/int-24.svg",
+      "room": "Гостиная"
+    }
+  ],
+  "plans": [
+    "/img/plan-1.svg",
+    "/img/plan-2.svg",
+    "/img/plan-3.svg",
+    "/img/plan-4.svg",
+    "/img/plan-5.svg",
+    "/img/plan-6.svg",
+    "/img/plan-7.svg",
+    "/img/plan-8.svg"
+  ],
+  "agents": [
+    "/img/agent-1.svg",
+    "/img/agent-2.svg",
+    "/img/agent-3.svg",
+    "/img/agent-4.svg",
+    "/img/agent-5.svg",
+    "/img/agent-6.svg",
+    "/img/agent-7.svg",
+    "/img/agent-8.svg",
+    "/img/agent-9.svg",
+    "/img/agent-10.svg",
+    "/img/agent-11.svg",
+    "/img/agent-12.svg"
+  ]
+}

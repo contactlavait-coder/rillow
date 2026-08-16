@@ -1,0 +1,3040 @@
+[
+ {
+  "id": "sp-1",
+  "name": "Артём Соколов",
+  "nameEn": "Artem Sokolov",
+  "photo": "/img/agent-1.svg",
+  "cityId": "msk",
+  "city": "Москва",
+  "cityEn": "Moscow",
+  "rating": 4.75,
+  "reviews": 201,
+  "showings": 322,
+  "yearsAtRillow": 2.3,
+  "languages": [
+   "en",
+   "ru",
+   "tt"
+  ],
+  "specialties": [
+   "Загородная",
+   "Ипотека",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Mortgage",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёл 322 показов в городе Москва. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 322 viewings in Moscow. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 25,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-2",
+  "name": "Полина Панова",
+  "nameEn": "Polina Panova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "msk",
+  "city": "Москва",
+  "cityEn": "Moscow",
+  "rating": 4.62,
+  "reviews": 87,
+  "showings": 698,
+  "yearsAtRillow": 5.6,
+  "languages": [
+   "en",
+   "ru",
+   "zh"
+  ],
+  "specialties": [
+   "Загородная",
+   "Вторичка",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Resale",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёла 698 показов в городе Москва. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 698 viewings in Moscow. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 25,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-3",
+  "name": "Георгий Волков",
+  "nameEn": "Georgiy Volkov",
+  "photo": "/img/agent-3.svg",
+  "cityId": "msk",
+  "city": "Москва",
+  "cityEn": "Moscow",
+  "rating": 4.62,
+  "reviews": 223,
+  "showings": 1392,
+  "yearsAtRillow": 7.4,
+  "languages": [
+   "en",
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Инвестиции",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "Investment",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1392 показов в городе Москва. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1392 viewings in Moscow. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 17,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-4",
+  "name": "Дарья Никитина",
+  "nameEn": "Darya Nikitina",
+  "photo": "/img/agent-4.svg",
+  "cityId": "msk",
+  "city": "Москва",
+  "cityEn": "Moscow",
+  "rating": 4.73,
+  "reviews": 373,
+  "showings": 973,
+  "yearsAtRillow": 2.7,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Аренда",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "Rentals",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёла 973 показов в городе Москва. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 973 viewings in Moscow. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 5,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-5",
+  "name": "Сергей Лебедев",
+  "nameEn": "Sergey Lebedev",
+  "photo": "/img/agent-5.svg",
+  "cityId": "msk",
+  "city": "Москва",
+  "cityEn": "Moscow",
+  "rating": 4.88,
+  "reviews": 92,
+  "showings": 1061,
+  "yearsAtRillow": 3.8,
+  "languages": [
+   "ru",
+   "en",
+   "tt"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Новостройки",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "New developments",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1061 показов в городе Москва. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1061 viewings in Moscow. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 18,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-6",
+  "name": "Зоя Белова",
+  "nameEn": "Zoya Belova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "msk",
+  "city": "Москва",
+  "cityEn": "Moscow",
+  "rating": 4.8,
+  "reviews": 77,
+  "showings": 891,
+  "yearsAtRillow": 7.3,
+  "languages": [
+   "ru",
+   "en",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Первая покупка",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "First-time buyers",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 891 показов в городе Москва. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 891 viewings in Moscow. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 18,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-7",
+  "name": "Иван Зайцев",
+  "nameEn": "Ivan Zaytsev",
+  "photo": "/img/agent-7.svg",
+  "cityId": "spb",
+  "city": "Санкт-Петербург",
+  "cityEn": "Saint Petersburg",
+  "rating": 4.83,
+  "reviews": 270,
+  "showings": 648,
+  "yearsAtRillow": 6.3,
+  "languages": [
+   "ru",
+   "zh",
+   "tt",
+   "de"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Загородная",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Country homes",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 648 показов в городе Санкт-Петербург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 648 viewings in Saint Petersburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 8,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-8",
+  "name": "Юлия Мельникова",
+  "nameEn": "Yuliya Melnikova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "spb",
+  "city": "Санкт-Петербург",
+  "cityEn": "Saint Petersburg",
+  "rating": 4.63,
+  "reviews": 154,
+  "showings": 1128,
+  "yearsAtRillow": 3.1,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Загородная",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Country homes",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1128 показов в городе Санкт-Петербург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1128 viewings in Saint Petersburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-9",
+  "name": "Илья Гусев",
+  "nameEn": "Ilya Gusev",
+  "photo": "/img/agent-9.svg",
+  "cityId": "spb",
+  "city": "Санкт-Петербург",
+  "cityEn": "Saint Petersburg",
+  "rating": 4.87,
+  "reviews": 297,
+  "showings": 1290,
+  "yearsAtRillow": 6.1,
+  "languages": [
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Загородная",
+   "Новостройки",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "New developments",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1290 показов в городе Санкт-Петербург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1290 viewings in Saint Petersburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 17,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-10",
+  "name": "Ирина Козлова",
+  "nameEn": "Irina Kozlova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "spb",
+  "city": "Санкт-Петербург",
+  "cityEn": "Saint Petersburg",
+  "rating": 4.95,
+  "reviews": 288,
+  "showings": 681,
+  "yearsAtRillow": 9,
+  "languages": [
+   "de",
+   "ru",
+   "en"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Ипотека",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Mortgage",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2017",
+  "bio": "Штатный специалист по показам Rillow. Провёла 681 показов в городе Санкт-Петербург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 681 viewings in Saint Petersburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 8,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-11",
+  "name": "Егор Комаров",
+  "nameEn": "Egor Komarov",
+  "photo": "/img/agent-11.svg",
+  "cityId": "spb",
+  "city": "Санкт-Петербург",
+  "cityEn": "Saint Petersburg",
+  "rating": 4.81,
+  "reviews": 170,
+  "showings": 884,
+  "yearsAtRillow": 3.9,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Аренда",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Rentals",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 884 показов в городе Санкт-Петербург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 884 viewings in Saint Petersburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-12",
+  "name": "Кристина Кузнецова",
+  "nameEn": "Kristina Kuznetsova",
+  "photo": "/img/agent-12.svg",
+  "cityId": "spb",
+  "city": "Санкт-Петербург",
+  "cityEn": "Saint Petersburg",
+  "rating": 4.79,
+  "reviews": 275,
+  "showings": 201,
+  "yearsAtRillow": 7.5,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Ипотека",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Mortgage",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 201 показов в городе Санкт-Петербург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 201 viewings in Saint Petersburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 4,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-13",
+  "name": "Максим Ершов",
+  "nameEn": "Maksim Ershov",
+  "photo": "/img/agent-1.svg",
+  "cityId": "nsk",
+  "city": "Новосибирск",
+  "cityEn": "Novosibirsk",
+  "rating": 4.71,
+  "reviews": 337,
+  "showings": 973,
+  "yearsAtRillow": 3.6,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Вторичка",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Resale",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 973 показов в городе Новосибирск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 973 viewings in Novosibirsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 16,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-14",
+  "name": "Вера Морозова",
+  "nameEn": "Vera Morozova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "nsk",
+  "city": "Новосибирск",
+  "cityEn": "Novosibirsk",
+  "rating": 4.63,
+  "reviews": 297,
+  "showings": 1368,
+  "yearsAtRillow": 3.8,
+  "languages": [
+   "zh",
+   "ru"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Новостройки",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "New developments",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1368 показов в городе Новосибирск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1368 viewings in Novosibirsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 14,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-15",
+  "name": "Леонид Фомин",
+  "nameEn": "Leonid Fomin",
+  "photo": "/img/agent-3.svg",
+  "cityId": "nsk",
+  "city": "Новосибирск",
+  "cityEn": "Novosibirsk",
+  "rating": 4.99,
+  "reviews": 217,
+  "showings": 1232,
+  "yearsAtRillow": 4.6,
+  "languages": [
+   "ru",
+   "tt"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Новостройки",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "New developments",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1232 показов в городе Новосибирск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1232 viewings in Novosibirsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-16",
+  "name": "Мария Новикова",
+  "nameEn": "Mariya Novikova",
+  "photo": "/img/agent-4.svg",
+  "cityId": "ekb",
+  "city": "Екатеринбург",
+  "cityEn": "Yekaterinburg",
+  "rating": 4.88,
+  "reviews": 327,
+  "showings": 1056,
+  "yearsAtRillow": 6.7,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Аренда",
+   "Вторичка",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Resale",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1056 показов в городе Екатеринбург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1056 viewings in Yekaterinburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 24,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-17",
+  "name": "Андрей Тарасов",
+  "nameEn": "Andrey Tarasov",
+  "photo": "/img/agent-5.svg",
+  "cityId": "ekb",
+  "city": "Екатеринбург",
+  "cityEn": "Yekaterinburg",
+  "rating": 4.75,
+  "reviews": 340,
+  "showings": 968,
+  "yearsAtRillow": 6.3,
+  "languages": [
+   "de",
+   "tt",
+   "ru"
+  ],
+  "specialties": [
+   "Аренда",
+   "Вторичка",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Resale",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 968 показов в городе Екатеринбург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 968 viewings in Yekaterinburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-18",
+  "name": "Наталья Романова",
+  "nameEn": "Natalya Romanova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "ekb",
+  "city": "Екатеринбург",
+  "cityEn": "Yekaterinburg",
+  "rating": 4.96,
+  "reviews": 246,
+  "showings": 1337,
+  "yearsAtRillow": 7.4,
+  "languages": [
+   "ru",
+   "zh",
+   "en"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Загородная",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Country homes",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1337 показов в городе Екатеринбург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1337 viewings in Yekaterinburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 4,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-19",
+  "name": "Павел Щербаков",
+  "nameEn": "Pavel Shcherbakov",
+  "photo": "/img/agent-7.svg",
+  "cityId": "kzn",
+  "city": "Казань",
+  "cityEn": "Kazan",
+  "rating": 4.93,
+  "reviews": 199,
+  "showings": 1049,
+  "yearsAtRillow": 4,
+  "languages": [
+   "ru",
+   "zh",
+   "en",
+   "de"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Первая покупка",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "First-time buyers",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1049 показов в городе Казань. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1049 viewings in Kazan. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-20",
+  "name": "Елена Орлова",
+  "nameEn": "Elena Orlova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "kzn",
+  "city": "Казань",
+  "cityEn": "Kazan",
+  "rating": 4.88,
+  "reviews": 149,
+  "showings": 863,
+  "yearsAtRillow": 4.9,
+  "languages": [
+   "ru",
+   "de",
+   "tt",
+   "zh"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Первая покупка",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "First-time buyers",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёла 863 показов в городе Казань. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 863 viewings in Kazan. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-21",
+  "name": "Артём Соколов",
+  "nameEn": "Artem Sokolov",
+  "photo": "/img/agent-9.svg",
+  "cityId": "nnov",
+  "city": "Нижний Новгород",
+  "cityEn": "Nizhny Novgorod",
+  "rating": 4.86,
+  "reviews": 150,
+  "showings": 1299,
+  "yearsAtRillow": 7.6,
+  "languages": [
+   "ru",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Аренда",
+   "Загородная",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Country homes",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1299 показов в городе Нижний Новгород. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1299 viewings in Nizhny Novgorod. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-22",
+  "name": "Полина Панова",
+  "nameEn": "Polina Panova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "nnov",
+  "city": "Нижний Новгород",
+  "cityEn": "Nizhny Novgorod",
+  "rating": 4.84,
+  "reviews": 45,
+  "showings": 1255,
+  "yearsAtRillow": 4,
+  "languages": [
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Ипотека",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Mortgage",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1255 показов в городе Нижний Новгород. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1255 viewings in Nizhny Novgorod. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-23",
+  "name": "Георгий Волков",
+  "nameEn": "Georgiy Volkov",
+  "photo": "/img/agent-11.svg",
+  "cityId": "krsk",
+  "city": "Красноярск",
+  "cityEn": "Krasnoyarsk",
+  "rating": 4.64,
+  "reviews": 211,
+  "showings": 661,
+  "yearsAtRillow": 7,
+  "languages": [
+   "tt",
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Аренда",
+   "Новостройки",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "New developments",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 661 показов в городе Красноярск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 661 viewings in Krasnoyarsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 5,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-24",
+  "name": "Дарья Никитина",
+  "nameEn": "Darya Nikitina",
+  "photo": "/img/agent-12.svg",
+  "cityId": "krsk",
+  "city": "Красноярск",
+  "cityEn": "Krasnoyarsk",
+  "rating": 4.97,
+  "reviews": 265,
+  "showings": 554,
+  "yearsAtRillow": 5.7,
+  "languages": [
+   "ru",
+   "en",
+   "tt"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Загородная",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Country homes",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёла 554 показов в городе Красноярск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 554 viewings in Krasnoyarsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 10,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-25",
+  "name": "Сергей Лебедев",
+  "nameEn": "Sergey Lebedev",
+  "photo": "/img/agent-1.svg",
+  "cityId": "chel",
+  "city": "Челябинск",
+  "cityEn": "Chelyabinsk",
+  "rating": 4.87,
+  "reviews": 254,
+  "showings": 1116,
+  "yearsAtRillow": 6.5,
+  "languages": [
+   "en",
+   "ru"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Первая покупка",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "First-time buyers",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1116 показов в городе Челябинск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1116 viewings in Chelyabinsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-26",
+  "name": "Зоя Белова",
+  "nameEn": "Zoya Belova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "chel",
+  "city": "Челябинск",
+  "cityEn": "Chelyabinsk",
+  "rating": 4.85,
+  "reviews": 63,
+  "showings": 1130,
+  "yearsAtRillow": 7.5,
+  "languages": [
+   "de",
+   "en",
+   "ru"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Загородная",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "Country homes",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1130 показов в городе Челябинск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1130 viewings in Chelyabinsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 5,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-27",
+  "name": "Иван Зайцев",
+  "nameEn": "Ivan Zaytsev",
+  "photo": "/img/agent-3.svg",
+  "cityId": "smr",
+  "city": "Самара",
+  "cityEn": "Samara",
+  "rating": 4.75,
+  "reviews": 95,
+  "showings": 907,
+  "yearsAtRillow": 7.9,
+  "languages": [
+   "ru",
+   "de",
+   "zh",
+   "tt"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Аренда",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Rentals",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 907 показов в городе Самара. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 907 viewings in Samara. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 4,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-28",
+  "name": "Юлия Мельникова",
+  "nameEn": "Yuliya Melnikova",
+  "photo": "/img/agent-4.svg",
+  "cityId": "smr",
+  "city": "Самара",
+  "cityEn": "Samara",
+  "rating": 4.78,
+  "reviews": 104,
+  "showings": 1219,
+  "yearsAtRillow": 3.8,
+  "languages": [
+   "tt",
+   "ru",
+   "en"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Новостройки",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "New developments",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1219 показов в городе Самара. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1219 viewings in Samara. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 10,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-29",
+  "name": "Илья Гусев",
+  "nameEn": "Ilya Gusev",
+  "photo": "/img/agent-5.svg",
+  "cityId": "ufa",
+  "city": "Уфа",
+  "cityEn": "Ufa",
+  "rating": 4.81,
+  "reviews": 281,
+  "showings": 801,
+  "yearsAtRillow": 5.7,
+  "languages": [
+   "ru",
+   "tt",
+   "zh"
+  ],
+  "specialties": [
+   "Аренда",
+   "Загородная",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Country homes",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 801 показов в городе Уфа. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 801 viewings in Ufa. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 17,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-30",
+  "name": "Ирина Козлова",
+  "nameEn": "Irina Kozlova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "ufa",
+  "city": "Уфа",
+  "cityEn": "Ufa",
+  "rating": 4.97,
+  "reviews": 318,
+  "showings": 1361,
+  "yearsAtRillow": 7.9,
+  "languages": [
+   "ru",
+   "tt"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Аренда",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Rentals",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1361 показов в городе Уфа. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1361 viewings in Ufa. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 24,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-31",
+  "name": "Егор Комаров",
+  "nameEn": "Egor Komarov",
+  "photo": "/img/agent-7.svg",
+  "cityId": "rnd",
+  "city": "Ростов-на-Дону",
+  "cityEn": "Rostov-on-Don",
+  "rating": 4.92,
+  "reviews": 351,
+  "showings": 700,
+  "yearsAtRillow": 3.7,
+  "languages": [
+   "ru",
+   "de",
+   "en",
+   "zh"
+  ],
+  "specialties": [
+   "Аренда",
+   "Первая покупка",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "First-time buyers",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 700 показов в городе Ростов-на-Дону. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 700 viewings in Rostov-on-Don. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 6,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-32",
+  "name": "Кристина Кузнецова",
+  "nameEn": "Kristina Kuznetsova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "rnd",
+  "city": "Ростов-на-Дону",
+  "cityEn": "Rostov-on-Don",
+  "rating": 4.89,
+  "reviews": 358,
+  "showings": 769,
+  "yearsAtRillow": 8.5,
+  "languages": [
+   "ru",
+   "en",
+   "zh"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Новостройки",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "New developments",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2017",
+  "bio": "Штатный специалист по показам Rillow. Провёла 769 показов в городе Ростов-на-Дону. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 769 viewings in Rostov-on-Don. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 18,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-33",
+  "name": "Максим Ершов",
+  "nameEn": "Maksim Ershov",
+  "photo": "/img/agent-9.svg",
+  "cityId": "krd",
+  "city": "Краснодар",
+  "cityEn": "Krasnodar",
+  "rating": 5,
+  "reviews": 325,
+  "showings": 1228,
+  "yearsAtRillow": 8.4,
+  "languages": [
+   "ru",
+   "en"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Аренда",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Rentals",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1228 показов в городе Краснодар. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1228 viewings in Krasnodar. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 9,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-34",
+  "name": "Вера Морозова",
+  "nameEn": "Vera Morozova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "krd",
+  "city": "Краснодар",
+  "cityEn": "Krasnodar",
+  "rating": 4.95,
+  "reviews": 268,
+  "showings": 675,
+  "yearsAtRillow": 4.1,
+  "languages": [
+   "ru",
+   "tt",
+   "de"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Первая покупка",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "First-time buyers",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 675 показов в городе Краснодар. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 675 viewings in Krasnodar. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 16,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-35",
+  "name": "Леонид Фомин",
+  "nameEn": "Leonid Fomin",
+  "photo": "/img/agent-11.svg",
+  "cityId": "omsk",
+  "city": "Омск",
+  "cityEn": "Omsk",
+  "rating": 4.86,
+  "reviews": 367,
+  "showings": 533,
+  "yearsAtRillow": 8.4,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Аренда",
+   "Инвестиции",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Investment",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 533 показов в городе Омск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 533 viewings in Omsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 10,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-36",
+  "name": "Мария Новикова",
+  "nameEn": "Mariya Novikova",
+  "photo": "/img/agent-12.svg",
+  "cityId": "omsk",
+  "city": "Омск",
+  "cityEn": "Omsk",
+  "rating": 4.84,
+  "reviews": 334,
+  "showings": 429,
+  "yearsAtRillow": 7.3,
+  "languages": [
+   "ru",
+   "en"
+  ],
+  "specialties": [
+   "Загородная",
+   "Первая покупка",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "First-time buyers",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 429 показов в городе Омск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 429 viewings in Omsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 14,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-37",
+  "name": "Андрей Тарасов",
+  "nameEn": "Andrey Tarasov",
+  "photo": "/img/agent-1.svg",
+  "cityId": "vrn",
+  "city": "Воронеж",
+  "cityEn": "Voronezh",
+  "rating": 4.7,
+  "reviews": 184,
+  "showings": 1231,
+  "yearsAtRillow": 4.6,
+  "languages": [
+   "en",
+   "ru",
+   "de"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Аренда",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Rentals",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1231 показов в городе Воронеж. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1231 viewings in Voronezh. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 22,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-38",
+  "name": "Наталья Романова",
+  "nameEn": "Natalya Romanova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "vrn",
+  "city": "Воронеж",
+  "cityEn": "Voronezh",
+  "rating": 4.96,
+  "reviews": 237,
+  "showings": 852,
+  "yearsAtRillow": 5.9,
+  "languages": [
+   "zh",
+   "ru"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Ипотека",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Mortgage",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёла 852 показов в городе Воронеж. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 852 viewings in Voronezh. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-39",
+  "name": "Павел Щербаков",
+  "nameEn": "Pavel Shcherbakov",
+  "photo": "/img/agent-3.svg",
+  "cityId": "perm",
+  "city": "Пермь",
+  "cityEn": "Perm",
+  "rating": 4.78,
+  "reviews": 343,
+  "showings": 223,
+  "yearsAtRillow": 2.9,
+  "languages": [
+   "ru",
+   "en",
+   "zh"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Инвестиции",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Investment",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёл 223 показов в городе Пермь. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 223 viewings in Perm. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-40",
+  "name": "Елена Орлова",
+  "nameEn": "Elena Orlova",
+  "photo": "/img/agent-4.svg",
+  "cityId": "perm",
+  "city": "Пермь",
+  "cityEn": "Perm",
+  "rating": 4.71,
+  "reviews": 248,
+  "showings": 1175,
+  "yearsAtRillow": 7.9,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Инвестиции",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Investment",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1175 показов в городе Пермь. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1175 viewings in Perm. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-41",
+  "name": "Артём Соколов",
+  "nameEn": "Artem Sokolov",
+  "photo": "/img/agent-5.svg",
+  "cityId": "vlg",
+  "city": "Волгоград",
+  "cityEn": "Volgograd",
+  "rating": 4.98,
+  "reviews": 313,
+  "showings": 702,
+  "yearsAtRillow": 1.9,
+  "languages": [
+   "ru",
+   "tt"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Вторичка",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Resale",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёл 702 показов в городе Волгоград. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 702 viewings in Volgograd. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 25,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-42",
+  "name": "Полина Панова",
+  "nameEn": "Polina Panova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "vlg",
+  "city": "Волгоград",
+  "cityEn": "Volgograd",
+  "rating": 4.8,
+  "reviews": 94,
+  "showings": 735,
+  "yearsAtRillow": 3.8,
+  "languages": [
+   "en",
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Первая покупка",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "First-time buyers",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 735 показов в городе Волгоград. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 735 viewings in Volgograd. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 4,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-43",
+  "name": "Георгий Волков",
+  "nameEn": "Georgiy Volkov",
+  "photo": "/img/agent-7.svg",
+  "cityId": "srt",
+  "city": "Саратов",
+  "cityEn": "Saratov",
+  "rating": 4.77,
+  "reviews": 220,
+  "showings": 405,
+  "yearsAtRillow": 8.9,
+  "languages": [
+   "ru",
+   "en",
+   "tt"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Загородная",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Country homes",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2017",
+  "bio": "Штатный специалист по показам Rillow. Провёл 405 показов в городе Саратов. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 405 viewings in Saratov. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-44",
+  "name": "Дарья Никитина",
+  "nameEn": "Darya Nikitina",
+  "photo": "/img/agent-8.svg",
+  "cityId": "srt",
+  "city": "Саратов",
+  "cityEn": "Saratov",
+  "rating": 4.71,
+  "reviews": 234,
+  "showings": 1183,
+  "yearsAtRillow": 7.4,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Загородная",
+   "Инвестиции",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Investment",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1183 показов в городе Саратов. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1183 viewings in Saratov. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 8,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-45",
+  "name": "Сергей Лебедев",
+  "nameEn": "Sergey Lebedev",
+  "photo": "/img/agent-9.svg",
+  "cityId": "tmn",
+  "city": "Тюмень",
+  "cityEn": "Tyumen",
+  "rating": 4.79,
+  "reviews": 47,
+  "showings": 1049,
+  "yearsAtRillow": 5.9,
+  "languages": [
+   "ru",
+   "de",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Первая покупка",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "First-time buyers",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1049 показов в городе Тюмень. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1049 viewings in Tyumen. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 7,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-46",
+  "name": "Зоя Белова",
+  "nameEn": "Zoya Belova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "tmn",
+  "city": "Тюмень",
+  "cityEn": "Tyumen",
+  "rating": 4.75,
+  "reviews": 190,
+  "showings": 733,
+  "yearsAtRillow": 7.2,
+  "languages": [
+   "zh",
+   "tt",
+   "ru"
+  ],
+  "specialties": [
+   "Загородная",
+   "Вторичка",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Resale",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 733 показов в городе Тюмень. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 733 viewings in Tyumen. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 7,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-47",
+  "name": "Иван Зайцев",
+  "nameEn": "Ivan Zaytsev",
+  "photo": "/img/agent-11.svg",
+  "cityId": "tlt",
+  "city": "Тольятти",
+  "cityEn": "Tolyatti",
+  "rating": 4.99,
+  "reviews": 270,
+  "showings": 693,
+  "yearsAtRillow": 7.3,
+  "languages": [
+   "ru",
+   "tt",
+   "de"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Ипотека",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Mortgage",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 693 показов в городе Тольятти. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 693 viewings in Tolyatti. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 15,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-48",
+  "name": "Юлия Мельникова",
+  "nameEn": "Yuliya Melnikova",
+  "photo": "/img/agent-12.svg",
+  "cityId": "brn",
+  "city": "Барнаул",
+  "cityEn": "Barnaul",
+  "rating": 4.99,
+  "reviews": 245,
+  "showings": 261,
+  "yearsAtRillow": 4.8,
+  "languages": [
+   "ru",
+   "en",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Загородная",
+   "Ипотека",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Mortgage",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёла 261 показов в городе Барнаул. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 261 viewings in Barnaul. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-49",
+  "name": "Илья Гусев",
+  "nameEn": "Ilya Gusev",
+  "photo": "/img/agent-1.svg",
+  "cityId": "mkh",
+  "city": "Махачкала",
+  "cityEn": "Makhachkala",
+  "rating": 4.9,
+  "reviews": 98,
+  "showings": 551,
+  "yearsAtRillow": 5.6,
+  "languages": [
+   "ru",
+   "de",
+   "tt"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Загородная",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Country homes",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 551 показов в городе Махачкала. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 551 viewings in Makhachkala. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 24,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-50",
+  "name": "Ирина Козлова",
+  "nameEn": "Irina Kozlova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "izh",
+  "city": "Ижевск",
+  "cityEn": "Izhevsk",
+  "rating": 4.76,
+  "reviews": 234,
+  "showings": 528,
+  "yearsAtRillow": 2.5,
+  "languages": [
+   "ru",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Аренда",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Rentals",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёла 528 показов в городе Ижевск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 528 viewings in Izhevsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 6,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-51",
+  "name": "Егор Комаров",
+  "nameEn": "Egor Komarov",
+  "photo": "/img/agent-3.svg",
+  "cityId": "khv",
+  "city": "Хабаровск",
+  "cityEn": "Khabarovsk",
+  "rating": 4.94,
+  "reviews": 230,
+  "showings": 1443,
+  "yearsAtRillow": 2.8,
+  "languages": [
+   "zh",
+   "ru",
+   "tt"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Аренда",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Rentals",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1443 показов в городе Хабаровск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1443 viewings in Khabarovsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 17,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-52",
+  "name": "Кристина Кузнецова",
+  "nameEn": "Kristina Kuznetsova",
+  "photo": "/img/agent-4.svg",
+  "cityId": "uln",
+  "city": "Ульяновск",
+  "cityEn": "Ulyanovsk",
+  "rating": 4.69,
+  "reviews": 199,
+  "showings": 1395,
+  "yearsAtRillow": 6.4,
+  "languages": [
+   "ru",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Аренда",
+   "Загородная",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Country homes",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1395 показов в городе Ульяновск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1395 viewings in Ulyanovsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-53",
+  "name": "Максим Ершов",
+  "nameEn": "Maksim Ershov",
+  "photo": "/img/agent-5.svg",
+  "cityId": "irk",
+  "city": "Иркутск",
+  "cityEn": "Irkutsk",
+  "rating": 4.84,
+  "reviews": 191,
+  "showings": 1119,
+  "yearsAtRillow": 4.3,
+  "languages": [
+   "zh",
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Аренда",
+   "Инвестиции",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Investment",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1119 показов в городе Иркутск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1119 viewings in Irkutsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-54",
+  "name": "Вера Морозова",
+  "nameEn": "Vera Morozova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "vvo",
+  "city": "Владивосток",
+  "cityEn": "Vladivostok",
+  "rating": 4.67,
+  "reviews": 110,
+  "showings": 240,
+  "yearsAtRillow": 3.2,
+  "languages": [
+   "ru",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Загородная",
+   "Вторичка",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Resale",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёла 240 показов в городе Владивосток. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 240 viewings in Vladivostok. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 14,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-55",
+  "name": "Леонид Фомин",
+  "nameEn": "Leonid Fomin",
+  "photo": "/img/agent-7.svg",
+  "cityId": "yar",
+  "city": "Ярославль",
+  "cityEn": "Yaroslavl",
+  "rating": 4.97,
+  "reviews": 170,
+  "showings": 733,
+  "yearsAtRillow": 5.2,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Ипотека",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Mortgage",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёл 733 показов в городе Ярославль. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 733 viewings in Yaroslavl. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 15,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-56",
+  "name": "Мария Новикова",
+  "nameEn": "Mariya Novikova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "tomsk",
+  "city": "Томск",
+  "cityEn": "Tomsk",
+  "rating": 4.7,
+  "reviews": 137,
+  "showings": 1092,
+  "yearsAtRillow": 7.8,
+  "languages": [
+   "ru",
+   "en",
+   "tt"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Ипотека",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Mortgage",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1092 показов в городе Томск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1092 viewings in Tomsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 11,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-57",
+  "name": "Андрей Тарасов",
+  "nameEn": "Andrey Tarasov",
+  "photo": "/img/agent-9.svg",
+  "cityId": "stv",
+  "city": "Ставрополь",
+  "cityEn": "Stavropol",
+  "rating": 4.96,
+  "reviews": 331,
+  "showings": 632,
+  "yearsAtRillow": 5.2,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Загородная",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "Country homes",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёл 632 показов в городе Ставрополь. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 632 viewings in Stavropol. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 12,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-58",
+  "name": "Наталья Романова",
+  "nameEn": "Natalya Romanova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "kem",
+  "city": "Кемерово",
+  "cityEn": "Kemerovo",
+  "rating": 4.94,
+  "reviews": 215,
+  "showings": 879,
+  "yearsAtRillow": 7.3,
+  "languages": [
+   "de",
+   "zh",
+   "ru"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Новостройки",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "New developments",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 879 показов в городе Кемерово. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 879 viewings in Kemerovo. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-59",
+  "name": "Павел Щербаков",
+  "nameEn": "Pavel Shcherbakov",
+  "photo": "/img/agent-11.svg",
+  "cityId": "nch",
+  "city": "Набережные Челны",
+  "cityEn": "Naberezhnye Chelny",
+  "rating": 4.98,
+  "reviews": 353,
+  "showings": 528,
+  "yearsAtRillow": 2.8,
+  "languages": [
+   "ru",
+   "de",
+   "tt"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Аренда",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Rentals",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёл 528 показов в городе Набережные Челны. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 528 viewings in Naberezhnye Chelny. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-60",
+  "name": "Елена Орлова",
+  "nameEn": "Elena Orlova",
+  "photo": "/img/agent-12.svg",
+  "cityId": "orb",
+  "city": "Оренбург",
+  "cityEn": "Orenburg",
+  "rating": 4.61,
+  "reviews": 112,
+  "showings": 1216,
+  "yearsAtRillow": 1.6,
+  "languages": [
+   "zh",
+   "de",
+   "ru"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Ипотека",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Mortgage",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1216 показов в городе Оренбург. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1216 viewings in Orenburg. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 18,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-61",
+  "name": "Артём Соколов",
+  "nameEn": "Artem Sokolov",
+  "photo": "/img/agent-1.svg",
+  "cityId": "nkz",
+  "city": "Новокузнецк",
+  "cityEn": "Novokuznetsk",
+  "rating": 4.96,
+  "reviews": 312,
+  "showings": 722,
+  "yearsAtRillow": 5.9,
+  "languages": [
+   "ru",
+   "en",
+   "de"
+  ],
+  "specialties": [
+   "Загородная",
+   "Первая покупка",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "First-time buyers",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёл 722 показов в городе Новокузнецк. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 722 viewings in Novokuznetsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 24,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-62",
+  "name": "Полина Панова",
+  "nameEn": "Polina Panova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "blsh",
+  "city": "Балашиха",
+  "cityEn": "Balashikha",
+  "rating": 4.77,
+  "reviews": 173,
+  "showings": 1094,
+  "yearsAtRillow": 7.1,
+  "languages": [
+   "tt",
+   "ru"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Загородная",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Country homes",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1094 показов в городе Балашиха. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1094 viewings in Balashikha. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 21,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-63",
+  "name": "Георгий Волков",
+  "nameEn": "Georgiy Volkov",
+  "photo": "/img/agent-3.svg",
+  "cityId": "rzn",
+  "city": "Рязань",
+  "cityEn": "Ryazan",
+  "rating": 4.7,
+  "reviews": 212,
+  "showings": 1122,
+  "yearsAtRillow": 4.7,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Загородная",
+   "Ипотека",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Mortgage",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1122 показов в городе Рязань. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1122 viewings in Ryazan. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 18,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-64",
+  "name": "Дарья Никитина",
+  "nameEn": "Darya Nikitina",
+  "photo": "/img/agent-4.svg",
+  "cityId": "cheb",
+  "city": "Чебоксары",
+  "cityEn": "Cheboksary",
+  "rating": 4.89,
+  "reviews": 297,
+  "showings": 319,
+  "yearsAtRillow": 2.5,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Ипотека",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Mortgage",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёла 319 показов в городе Чебоксары. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 319 viewings in Cheboksary. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 5,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-65",
+  "name": "Сергей Лебедев",
+  "nameEn": "Sergey Lebedev",
+  "photo": "/img/agent-5.svg",
+  "cityId": "pnz",
+  "city": "Пенза",
+  "cityEn": "Penza",
+  "rating": 4.94,
+  "reviews": 290,
+  "showings": 1347,
+  "yearsAtRillow": 2.3,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Инвестиции",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Investment",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1347 показов в городе Пенза. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1347 viewings in Penza. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 21,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-66",
+  "name": "Зоя Белова",
+  "nameEn": "Zoya Belova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "lpk",
+  "city": "Липецк",
+  "cityEn": "Lipetsk",
+  "rating": 4.64,
+  "reviews": 194,
+  "showings": 497,
+  "yearsAtRillow": 4.3,
+  "languages": [
+   "ru",
+   "de",
+   "zh",
+   "tt"
+  ],
+  "specialties": [
+   "Загородная",
+   "Аренда",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Rentals",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 497 показов в городе Липецк. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 497 viewings in Lipetsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 9,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-67",
+  "name": "Иван Зайцев",
+  "nameEn": "Ivan Zaytsev",
+  "photo": "/img/agent-7.svg",
+  "cityId": "klng",
+  "city": "Калининград",
+  "cityEn": "Kaliningrad",
+  "rating": 4.79,
+  "reviews": 335,
+  "showings": 341,
+  "yearsAtRillow": 8.3,
+  "languages": [
+   "ru",
+   "zh",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Загородная",
+   "Новостройки",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "New developments",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 341 показов в городе Калининград. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 341 viewings in Kaliningrad. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 10,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-68",
+  "name": "Юлия Мельникова",
+  "nameEn": "Yuliya Melnikova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "kirov",
+  "city": "Киров",
+  "cityEn": "Kirov",
+  "rating": 4.86,
+  "reviews": 168,
+  "showings": 232,
+  "yearsAtRillow": 4.2,
+  "languages": [
+   "en",
+   "ru"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Ипотека",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Mortgage",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёла 232 показов в городе Киров. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 232 viewings in Kirov. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 12,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-69",
+  "name": "Илья Гусев",
+  "nameEn": "Ilya Gusev",
+  "photo": "/img/agent-9.svg",
+  "cityId": "astr",
+  "city": "Астрахань",
+  "cityEn": "Astrakhan",
+  "rating": 4.94,
+  "reviews": 184,
+  "showings": 1094,
+  "yearsAtRillow": 3.5,
+  "languages": [
+   "ru",
+   "tt",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Новостройки",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "New developments",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1094 показов в городе Астрахань. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1094 viewings in Astrakhan. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 13,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-70",
+  "name": "Ирина Козлова",
+  "nameEn": "Irina Kozlova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "tula",
+  "city": "Тула",
+  "cityEn": "Tula",
+  "rating": 4.7,
+  "reviews": 323,
+  "showings": 381,
+  "yearsAtRillow": 1.9,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Ипотека",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Mortgage",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёла 381 показов в городе Тула. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 381 viewings in Tula. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-71",
+  "name": "Егор Комаров",
+  "nameEn": "Egor Komarov",
+  "photo": "/img/agent-11.svg",
+  "cityId": "sochi",
+  "city": "Сочи",
+  "cityEn": "Sochi",
+  "rating": 4.76,
+  "reviews": 184,
+  "showings": 1128,
+  "yearsAtRillow": 7.6,
+  "languages": [
+   "en",
+   "zh",
+   "ru"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Аренда",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Rentals",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1128 показов в городе Сочи. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1128 viewings in Sochi. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 7,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-72",
+  "name": "Кристина Кузнецова",
+  "nameEn": "Kristina Kuznetsova",
+  "photo": "/img/agent-12.svg",
+  "cityId": "uud",
+  "city": "Улан-Удэ",
+  "cityEn": "Ulan-Ude",
+  "rating": 4.69,
+  "reviews": 245,
+  "showings": 430,
+  "yearsAtRillow": 8.2,
+  "languages": [
+   "ru",
+   "tt",
+   "zh"
+  ],
+  "specialties": [
+   "Аренда",
+   "Вторичка",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Resale",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 430 показов в городе Улан-Удэ. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 430 viewings in Ulan-Ude. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 6,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-73",
+  "name": "Максим Ершов",
+  "nameEn": "Maksim Ershov",
+  "photo": "/img/agent-1.svg",
+  "cityId": "krsk2",
+  "city": "Курск",
+  "cityEn": "Kursk",
+  "rating": 4.9,
+  "reviews": 249,
+  "showings": 431,
+  "yearsAtRillow": 1.9,
+  "languages": [
+   "ru",
+   "zh"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Вторичка",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Resale",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёл 431 показов в городе Курск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 431 viewings in Kursk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 4,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-74",
+  "name": "Вера Морозова",
+  "nameEn": "Vera Morozova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "tver",
+  "city": "Тверь",
+  "cityEn": "Tver",
+  "rating": 4.72,
+  "reviews": 373,
+  "showings": 671,
+  "yearsAtRillow": 3.2,
+  "languages": [
+   "ru",
+   "de",
+   "tt"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Инвестиции",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Investment",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2023",
+  "bio": "Штатный специалист по показам Rillow. Провёла 671 показов в городе Тверь. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 671 viewings in Tver. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 7,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-75",
+  "name": "Леонид Фомин",
+  "nameEn": "Leonid Fomin",
+  "photo": "/img/agent-3.svg",
+  "cityId": "mgn",
+  "city": "Магнитогорск",
+  "cityEn": "Magnitogorsk",
+  "rating": 4.64,
+  "reviews": 53,
+  "showings": 718,
+  "yearsAtRillow": 6.5,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Новостройки",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "New developments",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 718 показов в городе Магнитогорск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 718 viewings in Magnitogorsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-76",
+  "name": "Мария Новикова",
+  "nameEn": "Mariya Novikova",
+  "photo": "/img/agent-4.svg",
+  "cityId": "surgut",
+  "city": "Сургут",
+  "cityEn": "Surgut",
+  "rating": 4.67,
+  "reviews": 379,
+  "showings": 696,
+  "yearsAtRillow": 4.6,
+  "languages": [
+   "ru",
+   "zh",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Аренда",
+   "Ипотека",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Mortgage",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёла 696 показов в городе Сургут. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 696 viewings in Surgut. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 22,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-77",
+  "name": "Андрей Тарасов",
+  "nameEn": "Andrey Tarasov",
+  "photo": "/img/agent-5.svg",
+  "cityId": "brnsk",
+  "city": "Брянск",
+  "cityEn": "Bryansk",
+  "rating": 4.98,
+  "reviews": 134,
+  "showings": 448,
+  "yearsAtRillow": 3.7,
+  "languages": [
+   "ru",
+   "zh"
+  ],
+  "specialties": [
+   "Загородная",
+   "Новостройки",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "New developments",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2022",
+  "bio": "Штатный специалист по показам Rillow. Провёл 448 показов в городе Брянск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 448 viewings in Bryansk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-78",
+  "name": "Наталья Романова",
+  "nameEn": "Natalya Romanova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "ykt",
+  "city": "Якутск",
+  "cityEn": "Yakutsk",
+  "rating": 4.98,
+  "reviews": 71,
+  "showings": 499,
+  "yearsAtRillow": 4.9,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Новостройки",
+   "Инвестиции",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "New developments",
+   "Investment",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёла 499 показов в городе Якутск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 499 viewings in Yakutsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 22,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-79",
+  "name": "Павел Щербаков",
+  "nameEn": "Pavel Shcherbakov",
+  "photo": "/img/agent-7.svg",
+  "cityId": "ivn",
+  "city": "Иваново",
+  "cityEn": "Ivanovo",
+  "rating": 4.88,
+  "reviews": 136,
+  "showings": 1325,
+  "yearsAtRillow": 6.6,
+  "languages": [
+   "ru",
+   "zh",
+   "en",
+   "de"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Инвестиции",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "Investment",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1325 показов в городе Иваново. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1325 viewings in Ivanovo. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 11,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-80",
+  "name": "Елена Орлова",
+  "nameEn": "Elena Orlova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "vlad",
+  "city": "Владимир",
+  "cityEn": "Vladimir",
+  "rating": 4.78,
+  "reviews": 284,
+  "showings": 1179,
+  "yearsAtRillow": 5.5,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Ипотека",
+   "Аренда",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Mortgage",
+   "Rentals",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2020",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1179 показов в городе Владимир. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1179 viewings in Vladimir. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 15,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-81",
+  "name": "Артём Соколов",
+  "nameEn": "Artem Sokolov",
+  "photo": "/img/agent-9.svg",
+  "cityId": "ntag",
+  "city": "Нижний Тагил",
+  "cityEn": "Nizhny Tagil",
+  "rating": 4.78,
+  "reviews": 380,
+  "showings": 463,
+  "yearsAtRillow": 8.9,
+  "languages": [
+   "ru",
+   "zh",
+   "de"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Аренда",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Rentals",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2017",
+  "bio": "Штатный специалист по показам Rillow. Провёл 463 показов в городе Нижний Тагил. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 463 viewings in Nizhny Tagil. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 10,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-82",
+  "name": "Полина Панова",
+  "nameEn": "Polina Panova",
+  "photo": "/img/agent-10.svg",
+  "cityId": "klg",
+  "city": "Калуга",
+  "cityEn": "Kaluga",
+  "rating": 4.86,
+  "reviews": 147,
+  "showings": 337,
+  "yearsAtRillow": 2.3,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Аренда",
+   "Ипотека",
+   "Инвестиции"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Mortgage",
+   "Investment"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёла 337 показов в городе Калуга. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 337 viewings in Kaluga. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 23,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-83",
+  "name": "Георгий Волков",
+  "nameEn": "Georgiy Volkov",
+  "photo": "/img/agent-11.svg",
+  "cityId": "blg",
+  "city": "Белгород",
+  "cityEn": "Belgorod",
+  "rating": 4.82,
+  "reviews": 110,
+  "showings": 860,
+  "yearsAtRillow": 1.7,
+  "languages": [
+   "ru",
+   "zh"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Аренда",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Rentals",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2024",
+  "bio": "Штатный специалист по показам Rillow. Провёл 860 показов в городе Белгород. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 860 viewings in Belgorod. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 13,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-84",
+  "name": "Дарья Никитина",
+  "nameEn": "Darya Nikitina",
+  "photo": "/img/agent-12.svg",
+  "cityId": "chita",
+  "city": "Чита",
+  "cityEn": "Chita",
+  "rating": 4.63,
+  "reviews": 163,
+  "showings": 290,
+  "yearsAtRillow": 6.8,
+  "languages": [
+   "ru",
+   "de",
+   "zh"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Ипотека",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Mortgage",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 290 показов в городе Чита. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 290 viewings in Chita. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 21,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-85",
+  "name": "Сергей Лебедев",
+  "nameEn": "Sergey Lebedev",
+  "photo": "/img/agent-1.svg",
+  "cityId": "grz",
+  "city": "Грозный",
+  "cityEn": "Grozny",
+  "rating": 4.63,
+  "reviews": 88,
+  "showings": 1215,
+  "yearsAtRillow": 7.3,
+  "languages": [
+   "ru",
+   "tt",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Загородная",
+   "Ипотека",
+   "Вторичка"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "Mortgage",
+   "Resale"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1215 показов в городе Грозный. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1215 viewings in Grozny. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 11,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-86",
+  "name": "Зоя Белова",
+  "nameEn": "Zoya Belova",
+  "photo": "/img/agent-2.svg",
+  "cityId": "vlzh",
+  "city": "Волжский",
+  "cityEn": "Volzhsky",
+  "rating": 4.98,
+  "reviews": 144,
+  "showings": 659,
+  "yearsAtRillow": 7.1,
+  "languages": [
+   "ru",
+   "de",
+   "tt",
+   "en"
+  ],
+  "specialties": [
+   "Загородная",
+   "Новостройки",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "New developments",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 659 показов в городе Волжский. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 659 viewings in Volzhsky. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 16,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-87",
+  "name": "Иван Зайцев",
+  "nameEn": "Ivan Zaytsev",
+  "photo": "/img/agent-3.svg",
+  "cityId": "smol",
+  "city": "Смоленск",
+  "cityEn": "Smolensk",
+  "rating": 4.9,
+  "reviews": 44,
+  "showings": 589,
+  "yearsAtRillow": 7.5,
+  "languages": [
+   "ru",
+   "tt",
+   "de"
+  ],
+  "specialties": [
+   "Загородная",
+   "Новостройки",
+   "Аренда"
+  ],
+  "specialtiesEn": [
+   "Country homes",
+   "New developments",
+   "Rentals"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёл 589 показов в городе Смоленск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 589 viewings in Smolensk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 4,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-88",
+  "name": "Юлия Мельникова",
+  "nameEn": "Yuliya Melnikova",
+  "photo": "/img/agent-4.svg",
+  "cityId": "pdl",
+  "city": "Подольск",
+  "cityEn": "Podolsk",
+  "rating": 4.95,
+  "reviews": 242,
+  "showings": 1235,
+  "yearsAtRillow": 4.8,
+  "languages": [
+   "ru",
+   "tt",
+   "zh",
+   "en"
+  ],
+  "specialties": [
+   "Инвестиции",
+   "Загородная",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Investment",
+   "Country homes",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2021",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1235 показов в городе Подольск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1235 viewings in Podolsk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 9,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-89",
+  "name": "Илья Гусев",
+  "nameEn": "Ilya Gusev",
+  "photo": "/img/agent-5.svg",
+  "cityId": "srn",
+  "city": "Саранск",
+  "cityEn": "Saransk",
+  "rating": 4.88,
+  "reviews": 282,
+  "showings": 1315,
+  "yearsAtRillow": 8.8,
+  "languages": [
+   "ru",
+   "de"
+  ],
+  "specialties": [
+   "Вторичка",
+   "Инвестиции",
+   "Новостройки"
+  ],
+  "specialtiesEn": [
+   "Resale",
+   "Investment",
+   "New developments"
+  ],
+  "trainedAt": "Rillow Academy · 2017",
+  "bio": "Штатный специалист по показам Rillow. Провёл 1315 показов в городе Саранск. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1315 viewings in Saransk. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 2
+ },
+ {
+  "id": "sp-90",
+  "name": "Ирина Козлова",
+  "nameEn": "Irina Kozlova",
+  "photo": "/img/agent-6.svg",
+  "cityId": "vgd",
+  "city": "Вологда",
+  "cityEn": "Vologda",
+  "rating": 4.85,
+  "reviews": 356,
+  "showings": 1415,
+  "yearsAtRillow": 8,
+  "languages": [
+   "ru",
+   "zh",
+   "tt",
+   "de"
+  ],
+  "specialties": [
+   "Первая покупка",
+   "Новостройки",
+   "Ипотека"
+  ],
+  "specialtiesEn": [
+   "First-time buyers",
+   "New developments",
+   "Mortgage"
+  ],
+  "trainedAt": "Rillow Academy · 2018",
+  "bio": "Штатный специалист по показам Rillow. Провёла 1415 показов в городе Вологда. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 1415 viewings in Vologda. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 20,
+  "nextSlot": 1
+ },
+ {
+  "id": "sp-91",
+  "name": "Егор Комаров",
+  "nameEn": "Egor Komarov",
+  "photo": "/img/agent-7.svg",
+  "cityId": "kurgan",
+  "city": "Курган",
+  "cityEn": "Kurgan",
+  "rating": 4.73,
+  "reviews": 280,
+  "showings": 881,
+  "yearsAtRillow": 6.6,
+  "languages": [
+   "ru",
+   "de",
+   "en"
+  ],
+  "specialties": [
+   "Аренда",
+   "Новостройки",
+   "Загородная"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "New developments",
+   "Country homes"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёл 881 показов в городе Курган. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 881 viewings in Kurgan. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 10,
+  "nextSlot": 3
+ },
+ {
+  "id": "sp-92",
+  "name": "Кристина Кузнецова",
+  "nameEn": "Kristina Kuznetsova",
+  "photo": "/img/agent-8.svg",
+  "cityId": "cher",
+  "city": "Череповец",
+  "cityEn": "Cherepovets",
+  "rating": 4.71,
+  "reviews": 297,
+  "showings": 403,
+  "yearsAtRillow": 6.8,
+  "languages": [
+   "ru",
+   "en",
+   "de",
+   "tt"
+  ],
+  "specialties": [
+   "Аренда",
+   "Загородная",
+   "Первая покупка"
+  ],
+  "specialtiesEn": [
+   "Rentals",
+   "Country homes",
+   "First-time buyers"
+  ],
+  "trainedAt": "Rillow Academy · 2019",
+  "bio": "Штатный специалист по показам Rillow. Провёла 403 показов в городе Череповец. Работает на окладе: доход не зависит от того, купите вы этот объект, другой или не купите ничего.",
+  "bioEn": "Salaried Rillow showing specialist. Has run 403 viewings in Cherepovets. Paid a fixed salary — their income does not change whether you buy this home, another one, or nothing at all.",
+  "responseMin": 19,
+  "nextSlot": 2
+ }
+]
