@@ -1,11 +1,9 @@
 import { Link } from 'react-router-dom';
 import Logo from './Logo';
 import { useI18n } from '../i18n';
-import { geo, cityCounts } from '../lib/filters';
 
 export default function Footer() {
   const { t, lang } = useI18n();
-  const counts = cityCounts('sale');
 
   const cols = [
     {
@@ -67,22 +65,6 @@ export default function Footer() {
               </ul>
             </div>
           ))}
-        </div>
-
-        <div className="mt-10 border-t border-ink-line pt-8">
-          <h3 className="text-[13px] font-bold uppercase tracking-wider text-ink-mute">{t('home.cities')}</h3>
-          <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
-            {geo.map((c) => (
-              <Link
-                key={c.id}
-                to={`/search?city=${c.id}`}
-                className="text-[14px] text-ink-soft transition hover:text-brand-700"
-              >
-                {lang === 'en' ? c.en : c.ru}
-                <span className="ml-1 text-ink-mute">{counts[c.id] || 0}</span>
-              </Link>
-            ))}
-          </div>
         </div>
 
         <div className="mt-10 flex flex-col gap-4 border-t border-ink-line pt-6 text-[13px] text-ink-mute sm:flex-row sm:items-center sm:justify-between">

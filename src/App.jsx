@@ -20,6 +20,7 @@ const Compare = lazy(() => import('./pages/Compare'));
 const Auth = lazy(() => import('./pages/Auth'));
 const Account = lazy(() => import('./pages/Account'));
 const CreateListing = lazy(() => import('./pages/CreateListing'));
+const Admin = lazy(() => import('./pages/Admin'));
 const Contact = lazy(() => import('./pages/Contact'));
 const Credits = lazy(() => import('./pages/Credits'));
 const NotFound = lazy(() => import('./pages/NotFound'));
@@ -73,6 +74,7 @@ export default function App() {
             <Route path="/signup" element={<Auth mode="signup" />} />
             <Route path="/account" element={<Account />} />
             <Route path="/create" element={<CreateListing />} />
+            <Route path="/admin" element={<Admin />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/credits" element={<Credits />} />
             <Route path="*" element={<NotFound />} />

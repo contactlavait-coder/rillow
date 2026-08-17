@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { readLS, writeLS } from './storage';
 import { setExtraListings } from './filters';
+import { createListing as createRemote, fetchListings, listingsAreRemote } from './listings/remote';
 
 /**
  * All client-side user state in one place: saved homes, saved searches,
@@ -25,6 +26,24 @@ export function StoreProvider({ children }) {
   // direct link to a just-created listing resolves on a cold load.
   const [listingsVersion, setListingsVersion] = useState(0);
   useState(() => { setExtraListings(readLS('rillow.myListings', [])); return 0; });
+
+  // With Supabase configured, listings live on the server: pull the approved
+  // set (plus this visitor's own, whatever their status) once on mount. The
+  // localStorage copy stays as the offline/demo path and as an optimistic
+  // cache, so a failed fetch degrades instead of emptying the site.
+  const [remoteReady, setRemoteReady] = useState(!listingsAreRemote());
+  useEffect(() => {
+    if (!listingsAreRemote()) return undefined;
+    let alive = true;
+    fetchListings()
+      .then((rows) => {
+        if (!alive) return;
+        setMyListings(rows);
+        setRemoteReady(true);
+      })
+      .catch(() => { if (alive) setRemoteReady(true); });
+    return () => { alive = false; };
+  }, []);
 
   useEffect(() => writeLS('rillow.saved', saved), [saved]);
   useEffect(() => writeLS('rillow.searches', searches), [searches]);
@@ -84,7 +103,29 @@ export function StoreProvider({ children }) {
 
     myListings,
     listingsVersion,
-    addListing: (listing) => setMyListings((prev) => [listing, ...prev]),
+    remoteListings: listingsAreRemote(),
+    remoteReady,
+    /**
+     * Optimistic insert. Locally the listing appears immediately; on the
+     * server it lands as 'pending' and stays invisible to everyone else until
+     * a moderator approves it. If the insert fails we roll it back rather than
+     * leave a listing that looks published but is not.
+     */
+    addListing: async (listing) => {
+      if (!listingsAreRemote()) {
+        setMyListings((prev) => [listing, ...prev]);
+        return { ok: true, status: 'active' };
+      }
+      setMyListings((prev) => [{ ...listing, moderation: { status: 'pending' } }, ...prev]);
+      try {
+        const saved = await createRemote(listing);
+        setMyListings((prev) => prev.map((l) => (l.id === listing.id ? saved : l)));
+        return { ok: true, status: saved?.moderation?.status || 'pending' };
+      } catch (e) {
+        setMyListings((prev) => prev.filter((l) => l.id !== listing.id));
+        return { ok: false, error: e.message || 'save-failed' };
+      }
+    },
     updateListing: (id, patch) => setMyListings((prev) => prev.map((l) => (l.id === id ? { ...l, ...patch } : l))),
     removeListing: (id) => setMyListings((prev) => prev.filter((l) => l.id !== id)),
 
@@ -93,7 +134,7 @@ export function StoreProvider({ children }) {
 
     toast,
     notify,
-  }), [saved, searches, compare, bookings, recent, myListings, listingsVersion, messages, toast, notify]);
+  }), [saved, searches, compare, bookings, recent, myListings, listingsVersion, messages, toast, notify, remoteReady]);
 
   return <StoreCtx.Provider value={value}>{children}</StoreCtx.Provider>;
 }

@@ -352,9 +352,11 @@ const I18nCtx = createContext(null);
 
 export function I18nProvider({ children }) {
   const [lang, setLang] = useState(() => {
+    // Russian is the default for everyone. The site serves the Russian market,
+    // so an English browser locale is not a reason to switch — only an explicit
+    // choice the visitor made previously (and kept in storage) overrides it.
     const saved = readLS('rillow.lang', null);
     if (saved === 'ru' || saved === 'en') return saved;
-    if (typeof navigator !== 'undefined' && /^en/i.test(navigator.language || '')) return 'en';
     return 'ru';
   });
 

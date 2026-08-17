@@ -4,6 +4,7 @@ import { IcCheck, IcClock, IcInfo, IcMail, IcPhone, IcPin, IcWarn } from '../com
 import { useI18n } from '../i18n';
 import { useAuth } from '../lib/auth';
 import { useStore } from '../lib/store';
+import { listingsAreRemote, sendContactMessage } from '../lib/listings/remote';
 import { geo, specialists } from '../lib/filters';
 
 const DEPTS = ['general', 'buying', 'selling', 'renting', 'mortgage', 'legal', 'press', 'complaint'];
@@ -28,9 +29,21 @@ export default function Contact() {
     return geo.filter((c) => ids.includes(c.id)).slice(0, 12);
   }, []);
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault();
+    // Keep the local copy either way, so the visitor's own history survives,
+    // but the message must actually reach Rillow when a backend is configured.
     addMessage(form);
+    if (listingsAreRemote()) {
+      try {
+        await sendContactMessage({ ...form, topic: form.dept });
+      } catch {
+        notify(lang === 'en'
+          ? 'Could not send just now — please email us directly.'
+          : 'Не удалось отправить — напишите нам на почту.', 'warn');
+        return;
+      }
+    }
     notify(t('contact.sent'));
     setSent(true);
     window.scrollTo({ top: 0, behavior: 'smooth' });

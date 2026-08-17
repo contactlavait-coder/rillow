@@ -8,7 +8,18 @@ import {
 import { useI18n } from '../i18n';
 import { cityCounts, geo, listings, search, specialists } from '../lib/filters';
 import articles from '../data/articles.json';
-import { dateShort, money, num } from '../lib/format';
+import { dateShort, money } from '../lib/format';
+
+/**
+ * Hero background.
+ *
+ * Drop any image at public/img/hero.jpg and it is used automatically --
+ * no code change. If that file is absent the <img> onError handler falls
+ * back to a photograph from the Wikimedia library, so the hero is never
+ * blank. Whatever you put at hero.jpg must be licensed for commercial use.
+ */
+const HERO_IMAGE = '/img/hero.jpg';
+const HERO_FALLBACK = '/img/photos/49314235001-novosibirsk-january-2020.jpg';
 
 const SUGGEST_LIMIT = 6;
 const norm = (s) => (s || '').toLowerCase().replace(/ё/g, 'е').trim();
@@ -54,13 +65,6 @@ export default function Home() {
     nav(`/search?${p.toString()}`);
   };
 
-  const stats = [
-    [num(listings.length), t('home.stat1')],
-    [num(specialists.length), t('home.stat2')],
-    [`~${Math.round(specialists.reduce((s, x) => s + x.responseMin, 0) / specialists.length)} ${t('book.min')}`, t('home.stat3')],
-    [(specialists.reduce((s, x) => s + x.rating, 0) / specialists.length).toFixed(2).replace('.', ','), t('home.stat4')],
-  ];
-
   const props = [
     [IcUser, t('home.valueProp1'), t('home.valueProp1Text')],
     [IcTrendDown, t('home.valueProp2'), t('home.valueProp2Text')],
@@ -80,8 +84,18 @@ export default function Home() {
       {/* ------------------------------------------------------------ hero */}
       <section className="relative overflow-hidden bg-ink">
         <div className="absolute inset-0">
-          <img src="/img/ext-7.svg" alt="" className="h-full w-full object-cover opacity-45" />
-          <div className="absolute inset-0 bg-gradient-to-br from-ink via-ink/85 to-brand-900/70" />
+          <img
+            src={HERO_IMAGE}
+            onError={(e) => { e.currentTarget.src = HERO_FALLBACK; }}
+            alt=""
+            aria-hidden="true"
+            className="h-full w-full object-cover object-center"
+          />
+          {/* Scrim: dark at the left where the headline and search sit, clearing
+              toward the right so the photograph still reads. Two layers rather
+              than one flat tint keeps the image from looking muddy. */}
+          <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/70 to-ink/35" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-ink/25" />
         </div>
 
         <div className="container-r relative py-16 sm:py-24 lg:py-28">
@@ -166,17 +180,6 @@ export default function Home() {
                 </Link>
               ))}
             </div>
-          </div>
-        </div>
-
-        <div className="relative border-t border-white/10">
-          <div className="container-r grid grid-cols-2 gap-6 py-6 sm:grid-cols-4">
-            {stats.map(([v, label]) => (
-              <div key={label}>
-                <p className="text-[24px] font-extrabold leading-none text-white sm:text-[28px]">{v}</p>
-                <p className="mt-1.5 text-[12.5px] leading-tight text-white/60">{label}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -316,31 +319,6 @@ export default function Home() {
         </div>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {rentals.map((l) => <ListingCard key={l.id} l={l} />)}
-        </div>
-      </section>
-
-      {/* ------------------------------------------------------------- cities */}
-      <section className="container-r pb-16 sm:pb-20">
-        <h2 className="sec-title">{t('home.cities')}</h2>
-        <p className="sec-sub">{t('home.citiesSub')}</p>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {geo.map((c, i) => (
-            <Link
-              key={c.id}
-              to={`/search?city=${c.id}`}
-              className="group relative overflow-hidden rounded-2xl ring-1 ring-ink-line"
-            >
-              <img src={`/img/ext-${(i * 3) % 16 + 1}.svg`} alt="" loading="lazy"
-                className="h-36 w-full object-cover transition-transform duration-500 group-hover:scale-105" />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/80 to-transparent" />
-              <div className="absolute bottom-0 left-0 p-4 text-white">
-                <p className="text-[17px] font-extrabold">{lang === 'en' ? c.en : c.ru}</p>
-                <p className="text-[13px] text-white/75">
-                  {cityCounts('sale')[c.id] || 0} {t('search.results')}
-                </p>
-              </div>
-            </Link>
-          ))}
         </div>
       </section>
 

@@ -48,8 +48,20 @@ export default function Header() {
   const nav = useNavigate();
   const loc = useLocation();
   const boxRef = useRef(null);
+  const menuRef = useRef(null);
 
   useEffect(() => { setOpen(false); setFocus(false); setMenu(false); }, [loc.pathname, loc.search]);
+  useEffect(() => {
+    if (!menu) return undefined;
+    const onDown = (e) => { if (menuRef.current && !menuRef.current.contains(e.target)) setMenu(false); };
+    const onKey = (e) => { if (e.key === 'Escape') setMenu(false); };
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onDown);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [menu]);
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     return () => { document.body.style.overflow = ''; };
@@ -178,7 +190,7 @@ export default function Header() {
           </Link>
 
           {status === 'in' ? (
-            <div className="relative ml-1 hidden md:block">
+            <div className="relative ml-1 hidden md:block" ref={menuRef}>
               <button
                 type="button"
                 onClick={() => setMenu((v) => !v)}
@@ -192,19 +204,24 @@ export default function Header() {
                 <IcChevronDown width={15} height={15} className="text-ink-mute" />
               </button>
               {menu && (
-                <>
-                  <div className="fixed inset-0 z-40" onClick={() => setMenu(false)} />
                   <div className="absolute right-0 top-11 z-50 w-56 overflow-hidden rounded-xl2 border border-ink-line bg-white py-1 shadow-pop animate-pop-in">
                     <Link to="/account" className="block px-4 py-2.5 text-[14px] font-medium hover:bg-ink-bg">{t('auth.myAccount')}</Link>
                     <Link to="/account#listings" className="block px-4 py-2.5 text-[14px] font-medium hover:bg-ink-bg">{t('account.listings')}</Link>
                     <Link to="/saved" className="block px-4 py-2.5 text-[14px] font-medium hover:bg-ink-bg">{t('nav.saved')}</Link>
                     <Link to="/create" className="block px-4 py-2.5 text-[14px] font-medium hover:bg-ink-bg">{t('nav.addListing')}</Link>
+                    {user?.role === 'admin' && (
+                      <>
+                        <div className="my-1 h-px bg-ink-line" />
+                        <Link to="/admin" className="block px-4 py-2.5 text-[14px] font-semibold text-brand-700 hover:bg-ink-bg">
+                          {lang === 'en' ? 'Moderation' : 'Модерация'}
+                        </Link>
+                      </>
+                    )}
                     <div className="my-1 h-px bg-ink-line" />
                     <button type="button" onClick={signOut} className="block w-full px-4 py-2.5 text-left text-[14px] font-medium text-brand-700 hover:bg-ink-bg">
                       {t('auth.signOut')}
                     </button>
                   </div>
-                </>
               )}
             </div>
           ) : (

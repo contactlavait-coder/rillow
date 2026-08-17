@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { createContext, useContext, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router-dom';
 import photoLib from '../data/photos.json';
 import {
@@ -66,6 +66,30 @@ const blank = {
   cadastralNumber: '',
 };
 
+/**
+ * Field must live at module scope.
+ *
+ * When it was declared inside CreateListing, every render produced a brand-new
+ * component type, so React tore down and rebuilt the whole subtree on each
+ * keystroke — the input lost focus after a single character. Hoisting it fixes
+ * that; the two values it needs from the form (whether the user has attempted
+ * submit, and the translated "required" string) come through a context so the
+ * 27 call sites stay unchanged.
+ */
+const FieldCtx = createContext({ touched: false, requiredText: '' });
+
+function Field({ id, label, children, error, hint }) {
+  const { touched, requiredText } = useContext(FieldCtx);
+  return (
+    <div>
+      <label className="label" htmlFor={id}>{label}</label>
+      {children}
+      {hint && <p className="mt-1.5 text-[12.5px] text-ink-mute">{hint}</p>}
+      {error && touched && <p className="mt-1.5 text-[12.5px] font-medium text-brand-700">{requiredText}</p>}
+    </div>
+  );
+}
+
 export default function CreateListing() {
   const { t, lang } = useI18n();
   const { status, user } = useAuth();
@@ -77,6 +101,8 @@ export default function CreateListing() {
   const [touched, setTouched] = useState(false);
   const [done, setDone] = useState(null);
   const [uploading, setUploading] = useState(false);
+  const [termsOk, setTermsOk] = useState(false);
+  const [saving, setSaving] = useState(false);
   const fileRef = useRef(null);
 
   const isHouse = form.propertyType === 'house' || form.propertyType === 'townhouse';
@@ -152,7 +178,7 @@ export default function CreateListing() {
     : 0;
 
   /* ----------------------------------------------------------- publish */
-  const publish = () => {
+  const publish = async () => {
     const areaN = Number(form.area);
     const priceN = Number(form.price);
     const typeMeta = PROPERTY_TYPES.find((x) => x.id === form.propertyType);
@@ -254,9 +280,26 @@ export default function CreateListing() {
       l.descriptionEn = `${l.titleEn} in ${l.districtEn}, ${l.cityEn}.`;
     }
 
-    addListing(l);
-    notify(t('create.done'));
-    setDone(l);
+    if (!termsOk) {
+      setTouched(true);
+      notify(lang === 'en'
+        ? 'Please accept the Rillow listing terms first.'
+        : 'Сначала примите условия размещения Rillow.', 'warn');
+      return;
+    }
+    setSaving(true);
+    const res = await addListing(l);
+    setSaving(false);
+    if (!res?.ok) {
+      notify(lang === 'en'
+        ? 'Could not publish. Please try again.'
+        : 'Не удалось опубликовать. Попробуйте ещё раз.', 'warn');
+      return;
+    }
+    notify(res.status === 'pending'
+      ? (lang === 'en' ? 'Sent for review' : 'Отправлено на проверку')
+      : t('create.done'));
+    setDone({ ...l, moderation: { status: res.status } });
     window.scrollTo({ top: 0 });
   };
 
@@ -307,17 +350,11 @@ export default function CreateListing() {
     );
   }
 
-  const Field = ({ id, label, children, error, hint }) => (
-    <div>
-      <label className="label" htmlFor={id}>{label}</label>
-      {children}
-      {hint && <p className="mt-1.5 text-[12.5px] text-ink-mute">{hint}</p>}
-      {error && touched && <p className="mt-1.5 text-[12.5px] font-medium text-brand-700">{t('create.required')}</p>}
-    </div>
-  );
   const err = (k) => (touched && errors[k] ? 'border-brand-600 ring-2 ring-brand-600/15' : '');
+  const fieldCtx = useMemo(() => ({ touched, requiredText: t('create.required') }), [touched, t]);
 
   return (
+    <FieldCtx.Provider value={fieldCtx}>
     <div className="container-r py-10 pb-20">
       <h1 className="text-[28px] font-extrabold tracking-[-0.03em] sm:text-[36px]">{t('create.title')}</h1>
       <p className="mt-2 max-w-2xl text-[15px] text-ink-mute">{t('create.sub')}</p>
@@ -729,6 +766,31 @@ export default function CreateListing() {
             </div>
           )}
 
+          {/* Terms gate. The database refuses an insert without an acceptance
+              timestamp, so this is enforced server-side too, not just here. */}
+          {step === STEPS.length - 1 && (
+            <div className="mt-8 rounded-xl2 border border-ink-line bg-ink-bg/50 p-4">
+              <label className="flex cursor-pointer items-start gap-3">
+                <input
+                  type="checkbox"
+                  checked={termsOk}
+                  onChange={(e) => setTermsOk(e.target.checked)}
+                  className="mt-0.5 h-4 w-4 shrink-0 accent-brand-600"
+                />
+                <span className="text-[14px] leading-snug">
+                  {lang === 'en'
+                    ? 'I confirm this listing is accurate, that I am entitled to advertise this property, and I accept the Rillow listing terms.'
+                    : 'Подтверждаю, что объявление достоверно, что я вправе размещать этот объект, и принимаю условия размещения Rillow.'}
+                </span>
+              </label>
+              <p className="mt-2.5 pl-7 text-[12.5px] text-ink-mute">
+                {lang === 'en'
+                  ? 'Listings are checked by Rillow before they appear publicly. This usually takes a few hours.'
+                  : 'Объявления проверяются Rillow перед публикацией. Обычно это занимает несколько часов.'}
+              </p>
+            </div>
+          )}
+
           {/* nav */}
           <div className="mt-8 flex items-center gap-3 border-t border-ink-line pt-6">
             <button type="button" onClick={() => go(-1)} disabled={step === 0} className="btn-ghost">
@@ -739,8 +801,16 @@ export default function CreateListing() {
                 {t('create.next')}<IcArrowRight width={16} height={16} />
               </button>
             ) : (
-              <button type="button" onClick={publish} className="btn-primary ml-auto">
-                <IcCheck width={17} height={17} />{t('create.publish')}
+              <button
+                type="button"
+                onClick={publish}
+                disabled={saving || !termsOk}
+                className="btn-primary ml-auto disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                <IcCheck width={17} height={17} />
+                {saving
+                  ? (lang === 'en' ? 'Publishing…' : 'Публикуем…')
+                  : t('create.publish')}
               </button>
             )}
           </div>
@@ -779,5 +849,6 @@ export default function CreateListing() {
         </aside>
       </div>
     </div>
+    </FieldCtx.Provider>
   );
 }

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { IcArrowLeft, IcArrowRight, IcClose, IcGrid } from './Icons';
 import { useI18n } from '../i18n';
 
@@ -8,7 +8,36 @@ export default function Gallery({ photos, plan, title }) {
   const [idx, setIdx] = useState(0);
   const [open, setOpen] = useState(false);
 
+  const trackRef = useRef(null);
+  const touchX = useRef(null);
+
   const go = useCallback((d) => setIdx((i) => (i + d + all.length) % all.length), [all.length]);
+
+  /** Keep the dots in step with however far the visitor has swiped. */
+  const onTrackScroll = useCallback((e) => {
+    const el = e.currentTarget;
+    if (!el.clientWidth) return;
+    const next = Math.round(el.scrollLeft / el.clientWidth);
+    setIdx((cur) => (next !== cur && next >= 0 && next < all.length ? next : cur));
+  }, [all.length]);
+
+  /** Horizontal swipe inside the lightbox. 45px beats an accidental drag. */
+  const onTouchStart = (e) => { touchX.current = e.changedTouches[0].clientX; };
+  const onTouchEnd = (e) => {
+    if (touchX.current === null) return;
+    const dx = e.changedTouches[0].clientX - touchX.current;
+    touchX.current = null;
+    if (Math.abs(dx) > 45) go(dx < 0 ? 1 : -1);
+  };
+
+  /** Closing the lightbox on a different photo should leave the track there. */
+  useEffect(() => {
+    if (open) return;
+    const el = trackRef.current;
+    if (!el || !el.clientWidth) return;
+    const target = idx * el.clientWidth;
+    if (Math.abs(el.scrollLeft - target) > 4) el.scrollTo({ left: target });
+  }, [open, idx]);
 
   useEffect(() => {
     if (!open) return undefined;
@@ -24,12 +53,37 @@ export default function Gallery({ photos, plan, title }) {
 
   return (
     <>
-      {/* hero mosaic — big shot plus a 2×2 of the rest, Zillow-style */}
-      <div className="grid gap-2 overflow-hidden rounded-2xl sm:grid-cols-[1.6fr_1fr] sm:gap-2">
+      {/* Mobile: a real swipe track. Native scroll-snap rather than a JS
+          carousel, so momentum, rubber-banding and accessibility come free and
+          it stays smooth on low-end phones. */}
+      <div
+        ref={trackRef}
+        onScroll={onTrackScroll}
+        className="no-scrollbar flex snap-x snap-mandatory overflow-x-auto rounded-2xl sm:hidden"
+      >
+        {all.map((p, i) => (
+          <button
+            key={`m-${p}-${i}`}
+            type="button"
+            onClick={() => { setIdx(i); setOpen(true); }}
+            className="relative aspect-[4/3] w-full shrink-0 snap-center overflow-hidden bg-ink-bg"
+          >
+            <img
+              src={p}
+              alt={i === 0 ? title : ''}
+              loading={i === 0 ? 'eager' : 'lazy'}
+              className="h-full w-full object-cover"
+            />
+          </button>
+        ))}
+      </div>
+
+      {/* Desktop: the mosaic — big shot plus a 2x2 of the rest */}
+      <div className="hidden gap-2 overflow-hidden rounded-2xl sm:grid sm:grid-cols-[1.6fr_1fr] sm:gap-2">
         <button
           type="button"
           onClick={() => { setIdx(0); setOpen(true); }}
-          className="group relative aspect-[4/3] overflow-hidden bg-ink-bg sm:aspect-auto sm:h-[420px]"
+          className="group relative overflow-hidden bg-ink-bg sm:h-[420px]"
         >
           <img src={all[0]} alt={title} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
         </button>
@@ -59,8 +113,11 @@ export default function Gallery({ photos, plan, title }) {
           {all.length} {t('listing.photos')}
         </button>
         <div className="ml-auto flex gap-1.5 sm:hidden">
-          {all.slice(0, 6).map((_, i) => (
-            <span key={i} className={`h-1.5 rounded-full ${i === idx ? 'w-4 bg-brand-600' : 'w-1.5 bg-ink-line'}`} />
+          {all.map((_, i) => (
+            <span
+              key={i}
+              className={`h-1.5 rounded-full transition-all ${i === idx ? 'w-4 bg-brand-600' : 'w-1.5 bg-ink-line'}`}
+            />
           ))}
         </div>
       </div>
@@ -76,7 +133,11 @@ export default function Gallery({ photos, plan, title }) {
             </button>
           </div>
 
-          <div className="relative flex flex-1 items-center justify-center px-2 sm:px-16">
+          <div
+            className="relative flex flex-1 items-center justify-center px-2 sm:px-16"
+            onTouchStart={onTouchStart}
+            onTouchEnd={onTouchEnd}
+          >
             <button
               type="button"
               onClick={() => go(-1)}

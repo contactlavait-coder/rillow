@@ -96,7 +96,10 @@ export const supabaseProvider = {
     const { data, error } = await sb.auth.signUp({
       email: email.trim().toLowerCase(),
       password,
-      options: { data: { name, phone } },
+      // city travels in the metadata too: with email confirmation enabled there
+      // is no session at signup, so the upsert below never runs and the
+      // on_auth_user_created trigger is what actually writes the profile row.
+      options: { data: { name, phone, city } },
     });
     if (error) throw translate(error);
     const user = data.user;
