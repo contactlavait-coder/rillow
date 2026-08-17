@@ -105,6 +105,13 @@ export default function CreateListing() {
   const [saving, setSaving] = useState(false);
   const fileRef = useRef(null);
 
+  /**
+   * Must stay above every early return. `done` short-circuits the render after
+   * publishing, and a hook below that point would run on some renders and not
+   * others -- React error #310, which blanked the page after submission.
+   */
+  const fieldCtx = useMemo(() => ({ touched, requiredText: t('create.required') }), [touched, t]);
+
   const isHouse = form.propertyType === 'house' || form.propertyType === 'townhouse';
   const city = cityById.get(form.cityId);
   const districts = useMemo(() => districtsWithCounts(form.cityId), [form.cityId]);
@@ -351,7 +358,6 @@ export default function CreateListing() {
   }
 
   const err = (k) => (touched && errors[k] ? 'border-brand-600 ring-2 ring-brand-600/15' : '');
-  const fieldCtx = useMemo(() => ({ touched, requiredText: t('create.required') }), [touched, t]);
 
   return (
     <FieldCtx.Provider value={fieldCtx}>

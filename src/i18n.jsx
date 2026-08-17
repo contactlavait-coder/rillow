@@ -350,12 +350,19 @@ Object.assign(DICT.en, EXTRA.en);
 
 const I18nCtx = createContext(null);
 
+/**
+ * Storage key is versioned. Early builds saved 'en' for anyone whose browser
+ * locale was English; bumping the key retires those values once so everybody
+ * starts on Russian, while a deliberate choice made from here on still sticks.
+ */
+const LANG_KEY = 'rillow.lang.v2';
+
 export function I18nProvider({ children }) {
   const [lang, setLang] = useState(() => {
     // Russian is the default for everyone. The site serves the Russian market,
     // so an English browser locale is not a reason to switch — only an explicit
     // choice the visitor made previously (and kept in storage) overrides it.
-    const saved = readLS('rillow.lang', null);
+    const saved = readLS(LANG_KEY, null);
     if (saved === 'ru' || saved === 'en') return saved;
     return 'ru';
   });
@@ -365,7 +372,7 @@ export function I18nProvider({ children }) {
   setFormatLang(lang);
 
   useEffect(() => {
-    writeLS('rillow.lang', lang);
+    writeLS(LANG_KEY, lang);
     if (typeof document !== 'undefined') document.documentElement.lang = lang;
   }, [lang]);
 

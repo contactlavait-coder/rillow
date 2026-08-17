@@ -105,7 +105,7 @@ export default function Header() {
 
         {/* compact search — hidden on the search page, which has its own */}
         {!isSearchPage && (
-          <div ref={boxRef} className="relative ml-2 hidden min-w-0 flex-1 max-w-sm lg:block">
+          <div ref={boxRef} className="relative ml-2 hidden min-w-0 flex-1 shrink max-w-[200px] xl:block 2xl:max-w-xs">
             <form onSubmit={submit}>
               <div className="relative">
                 <IcSearch className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-ink-mute" width={18} height={18} />
@@ -141,14 +141,14 @@ export default function Header() {
           </div>
         )}
 
-        <nav className="ml-auto hidden items-center gap-0.5 xl:flex">
+        <nav className="ml-auto hidden min-w-0 shrink items-center gap-0 xl:flex 2xl:gap-0.5">
           {NAV.map((n) => (
             <NavLink
               key={n.key}
               to={n.to}
               className={({ isActive }) => {
                 const active = isActive || (n.match && loc.pathname.startsWith(n.match) && n.match !== '/');
-                return `rounded-lg px-3 py-2 text-[14.5px] font-semibold transition ${
+                return `whitespace-nowrap rounded-lg px-2 py-2 text-[14px] font-semibold transition 2xl:px-3 2xl:text-[14.5px] ${
                   active ? 'text-brand-700 bg-brand-50' : 'text-ink-soft hover:text-ink hover:bg-ink-bg'}`;
               }}
             >
@@ -157,7 +157,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-1 xl:ml-2">
+        <div className="ml-auto flex shrink-0 items-center gap-1 xl:ml-2">
           <button
             type="button"
             onClick={toggle}
